@@ -32,7 +32,7 @@ HTML, CSS, JavaScript, React, Flask, FastAPI, Linux, Git, VS Code
 
 ---
 
-## 🚀 Projects (Engineering-Focused)
+## 🚀 Projects
 
 ### Vehicle Routing Problem Optimization (Classical + Quantum Computing)
 
